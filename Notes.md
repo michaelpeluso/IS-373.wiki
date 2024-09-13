@@ -18,3 +18,6 @@
 - for mac, linux, & windows
 - ^^ running locally or virtualized for each
 - create tasks for each, then add them as issues
+
+*next week**
+- devops
