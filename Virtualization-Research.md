@@ -1,1 +1,1 @@
-local virtualization for linux, mac, and widnows
+local virtualization for linux, mac, and windows
