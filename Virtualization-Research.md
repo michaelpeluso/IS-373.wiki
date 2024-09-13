@@ -43,7 +43,7 @@ Virtualization provides several significant advantages:
 
    Setting up new servers traditionally involves purchasing, installing, and configuring physical hardware, which can be time-consuming. Virtualization speeds up this process by allowing administrators to rapidly provision new virtual machines, often through automated scripts or management software.
 
-   ![Provisioning New VMs](path/to/provisioning-new-vms-image)  
+   ![Provisioning New VMs](https://www.redhat.com/architect/sites/default/files/styles/embed_large/public/2021-09/twostep1.png?itok=6Xep_ekR)  
    *Illustration or screenshot showing the rapid provisioning of virtual machines using automation tools.*
 
 ## Virtualization in Practice
