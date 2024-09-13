@@ -2,14 +2,14 @@
 
 Local virtualization is a technology that allows a single physical computer to host multiple virtual machines (VMs), each running its own operating system (OS). This capability is foundational for modern computing, enabling efficient resource utilization and providing a versatile environment for experimentation and learning.
 
-![Illustration of Virtualization Concept](path/to/virtualization-concept-image)  
+![Illustration of Virtualization Concept](https://www.cloud4u.com/upload/medialibrary/e69/what-is-a-virtualization-techology.png)
 *An illustration showing the abstraction layer of virtualization, depicting multiple virtual machines sharing a single physical server.*
 
-## The Concept of Virtualization
+## The Concept of Virtualization ## 
 
 Virtualization uses software to create an abstraction layer over physical hardware. This abstraction allows the division of a single computer's hardware components—such as the CPU, memory, and storage—into multiple virtual environments. Each virtual machine operates independently, with its own OS and applications, even though it shares the underlying physical resources with other VMs.
 
-![Diagram of Virtual Machines](path/to/virtual-machines-diagram)  
+![Diagram of Virtual Machines](https://webimages.mongodb.com/_com_assets/cms/lh54s33za1fuqrg98-VM.jpg?auto=format%252Ccompress)  
 *A diagram showing multiple virtual machines running on a single physical server, with each VM having its own OS and applications.*
 
 By leveraging virtualization, you can run multiple operating systems and applications on a single physical machine, optimizing hardware usage and reducing costs. This makes it an essential technology for both personal learning environments and enterprise IT infrastructure.
@@ -22,21 +22,21 @@ Virtualization provides several significant advantages:
 
    Traditional computing often required dedicating an entire physical server to a single application or operating system. This approach led to underutilized hardware resources. Virtualization allows multiple applications or operating systems to run on the same physical server by creating isolated virtual machines. This improves hardware utilization and reduces costs associated with maintaining multiple physical servers.
 
-   ![Before and After Virtualization](path/to/before-after-virtualization-image)  
+   ![Before and After Virtualization](https://github.com/user-attachments/assets/ecfa7881-292a-4696-adc0-fe6707caf90e)
    *Comparison image showing a single server dedicated to one application versus multiple VMs running on the same server after virtualization.*
 
 2. **Simplified Management**
 
    Virtualization enables centralized management through software-defined VMs. IT administrators can automate tasks such as deployment and configuration using virtualization management tools. This reduces the complexity and time associated with manual setup, making it easier to maintain consistent and repeatable environments.
 
-   ![Virtualization Management Dashboard](path/to/virtualization-management-dashboard)  
+   ![Virtualization Management Dashboard](https://access.redhat.com/webassets/avalon/d/Red_Hat_Virtualization-4.4-Administration_Guide-en-US/images/08b990f77ee83e09981cedd150d8347d/RHVdashboard.png)  
    *Screenshot of a virtualization management dashboard showing automated deployment and configuration of VMs.*
 
 3. **Reduced Downtime**
 
    Virtualization supports high availability and disaster recovery by allowing redundant virtual machines to run alongside each other. If a VM encounters issues, administrators can quickly switch to a backup VM, minimizing downtime and maintaining service continuity.
 
-   ![High Availability and Redundancy](path/to/high-availability-redundancy-image)  
+   ![High Availability and Redundancy](https://github.com/user-attachments/assets/2e7d65f0-f39a-4c41-9f04-139076991e0a)
    *Diagram illustrating the concept of high availability with redundant VMs ensuring continuous operation.*
 
 4. **Accelerated Provisioning**
@@ -54,14 +54,14 @@ Virtualization is widely used across various domains, from personal desktop envi
 
 - **Virtual Machines (VMs)**: Virtual environments that simulate physical computers. Each VM operates with its own OS and applications, isolated from other VMs.
 
-  ![Virtual Machine Configuration](path/to/virtual-machine-configuration-image)  
+  ![Virtual Machine Configuration](https://cdn.ttgtmedia.com/digitalguide/images/Misc/anatomy_avm_1.jpg)  
   *Diagram or screenshot showing the configuration and components of a virtual machine.*
 
 - **Hypervisors**: Software layers that manage and allocate hardware resources to VMs. There are two types of hypervisors:
   - **Type 1 (Bare-metal)**: Runs directly on the physical hardware, replacing the traditional OS.
   - **Type 2 (Hosted)**: Runs on top of an existing OS, managing VMs as applications within that OS.
 
-  ![Type 1 vs. Type 2 Hypervisors](path/to/type-1-vs-type-2-hypervisors)  
+  ![Type 1 vs. Type 2 Hypervisors](https://i.sstatic.net/TAMdL.png)  
   *Illustration comparing Type 1 and Type 2 hypervisors, showing their different architectures and use cases.*
 
 ## Getting Started with Virtualization
@@ -213,5 +213,3 @@ Both tools offer user-friendly interfaces for creating and managing VMs.
 ### Getting Started
 
 With these tools, you can create virtual environments to safely test server configurations, experiment with different setups, and develop web applications. Explore the resources provided, follow the installation guides, and start virtualizing to gain practical experience with server management.
-
-Happy virtualizing!
